@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Power BI Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f8f9fa;
+    }
+    .quiz-container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .question {
+      margin: 15px 0;
+      font-weight: bold;
+    }
+    .options label {
+      display: block;
+      margin: 5px 0;
+    }
+    button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    .result {
+      margin-top: 20px;
+      padding: 10px;
+      background: #e9ecef;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h2>Power BI Quiz</h2>
+    <form id="quizForm">
+      <div>
+        <p class="question">1. What is Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="A"> A spreadsheet software</label>
+          <label><input type="radio" name="q1" value="B"> A business intelligence tool</label>
+          <label><input type="radio" name="q1" value="C"> A word processing software</label>
+          <label><input type="radio" name="q1" value="D"> A presentation software</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">2. Which of the following is NOT a component of Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="A"> Power BI Desktop</label>
+          <label><input type="radio" name="q2" value="B"> Power BI Service</label>
+          <label><input type="radio" name="q2" value="C"> Power BI Mobile</label>
+          <label><input type="radio" name="q2" value="D"> Power BI Studio</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">3. What is the primary function of Power Query in Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="A"> To create visualizations</label>
+          <label><input type="radio" name="q3" value="B"> To extract, transform, and load data</label>
+          <label><input type="radio" name="q3" value="C"> To publish reports</label>
+          <label><input type="radio" name="q3" value="D"> To manage user permissions</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">4. Which file format is commonly used to import data into Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="A"> .docx</label>
+          <label><input type="radio" name="q4" value="B"> .xlsx</label>
+          <label><input type="radio" name="q4" value="C"> .pptx</label>
+          <label><input type="radio" name="q4" value="D"> .pdf</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">5. What is a ‘dashboard’ in Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="A"> A collection of data tables</label>
+          <label><input type="radio" name="q5" value="B"> A single page, often called a canvas, that uses visualizations to tell a story</label>
+          <label><input type="radio" name="q5" value="C"> A type of data model</label>
+          <label><input type="radio" name="q5" value="D"> A method of data extraction</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">6. Which language is used in Power BI to create measures and calculated columns?</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="A"> SQL</label>
+          <label><input type="radio" name="q6" value="B"> DAX</label>
+          <label><input type="radio" name="q6" value="C"> Python</label>
+          <label><input type="radio" name="q6" value="D"> R</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">7. What is the purpose of a slicer in Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="A"> To filter data in reports and dashboards</label>
+          <label><input type="radio" name="q7" value="B"> To create new data tables</label>
+          <label><input type="radio" name="q7" value="C"> To format visualizations</label>
+          <label><input type="radio" name="q7" value="D"> To publish reports</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">8. How can you share a Power BI report with others?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="A"> By printing it</label>
+          <label><input type="radio" name="q8" value="B"> By exporting it to Excel</label>
+          <label><input type="radio" name="q8" value="C"> By publishing it to the Power BI Service</label>
+          <label><input type="radio" name="q8" value="D"> By saving it as a PDF</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">9. What is a ‘relationship’ in Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q9" value="A"> A connection between two tables that defines how data in one table relates to data in another table</label>
+          <label><input type="radio" name="q9" value="B"> A type of visualization</label>
+          <label><input type="radio" name="q9" value="C"> A method of data extraction</label>
+          <label><input type="radio" name="q9" value="D"> A way to format reports</label>
+        </div>
+      </div>
+
+      <div>
+        <p class="question">10. Which visualization would you use to show trends over time in Power BI?</p>
+        <div class="options">
+          <label><input type="radio" name="q10" value="A"> Pie chart</label>
+          <label><input type="radio" name="q10" value="B"> Line chart</label>
+          <label><input type="radio" name="q10" value="C"> Bar chart</label>
+          <label><input type="radio" name="q10" value="D"> Scatter plot</label>
+        </div>
+      </div>
+
+      <br>
+      <button type="button" onclick="checkAnswers()">Submit</button>
+    </form>
+
+    <div id="result" class="result" style="display:none;"></div>
+  </div>
+
+  <script>
+    const correctAnswers = {
+      q1: 'B',
+      q2: 'D',
+      q3: 'B',
+      q4: 'B',
+      q5: 'B',
+      q6: 'B',
+      q7: 'A',
+      q8: 'C',
+      q9: 'A',
+      q10: 'B'
+    };
+
+    function checkAnswers() {
+      let score = 0;
+      const form = document.forms['quizForm'];
+      for (let key in correctAnswers) {
+        if (form[key].value === correctAnswers[key]) {
+          score++;
+        }
+      }
+      document.getElementById('result').style.display = 'block';
+      document.getElementById('result').innerHTML = `<b>Your Score:</b> ${score}/10`;
+    }
+  </script>
+</body>
+</html>
